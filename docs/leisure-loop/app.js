@@ -57,5 +57,5 @@ function make(){
 }
 function valid(){const e=errors();if(e.length){$('status').textContent='Fix before sharing: '+e.join(' ');return false}return true}
 $('generate').onclick=make;$('add').onclick=()=>{plan.push({day:'Additional session',week:plan.length?weekNo(plan[plan.length-1]):1,activity:'',type:'real-world',minutes:0,reason:'',alt:'',took:'',gave:'',repeat:''});render()};$('mins').oninput=stats;$('maxD').oninput=stats;$('digitalCount').oninput=stats;make();
-return {get plan(){return plan},$: $,clean:clean,mins:mins,total:total,digital:digital,cap:cap,share:share,weekNo:weekNo,weeks:weeks,weekTotal:weekTotal,weekDigital:weekDigital,weekCap:weekCap,errors:errors,stats:stats,valid:valid};
+return {get plan(){return plan},$: $,clean:clean,mins:mins,total:total,digital:digital,cap:cap,share:share,weekNo:weekNo,weeks:weeks,weekTotal:weekTotal,weekDigital:weekDigital,weekCap:weekCap,userMax:userMax,errors:errors,stats:stats,valid:valid};
 })();

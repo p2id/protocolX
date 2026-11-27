@@ -17,12 +17,12 @@ Use the [portable schedule prompt and template](../daily-and-weekly-leisure-sche
 
 Every schedule must show:
 - Total planned leisure minutes, planned digital minutes, and the formula: planned digital minutes ÷ total planned leisure minutes × 100 = digital share.
-- The 20% ceiling and the applicable cap, including any lower participant/configured/core-protocol limit.
+- The 20% ceiling and applicable cap, including any lower minute-based limit and any lower percentage limit converted separately for each week using floor(T × p ÷ 100).
 - Confirmation that the share is at most 20% and digital minutes are within the applicable cap.
 - Exactly one type per session, labelled real-world or digital.
 - A short reason and an offline/real-world alternative for every digital session.
 - Exactly these three post-session prompts for every session: “What did it take?”, “What did it give?”, and “Would you repeat it?” (yes / no / with conditions).
-- A weekly review of mood/restoration, cap compliance, and possible offline/real-world alternatives.
+- A weekly review of mood/restoration, actual digital share, actual 20% ceiling, any lower actual minute/percentage limit converted using actual total minutes, actual applicable cap, whether the cap was met, and possible offline/real-world alternatives.
 
 Before submitting, remove names, precise locations, contact details, sensitive information, and private post-session reflection answers. Keep the method self-sufficient, portable, editable, and usable without the repository. Do not imply that one schedule fits everyone.
 

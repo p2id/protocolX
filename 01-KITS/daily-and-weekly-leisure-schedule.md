@@ -25,7 +25,8 @@ Calculate the cap separately for each consecutive seven-day week. A plan shorter
 - Planned digital minutes (D) = minutes for **all** digital sessions in that same week.
 - Digital share = planned digital minutes ÷ total planned leisure minutes × 100 = D ÷ T × 100.
 - 20% ceiling = floor(T × 0.20) minutes.
-- Applicable cap = the lowest of the 20% ceiling, the core protocol's 480-minute weekly digital maximum, and any lower participant/configured limit. The core protocol's 50% allowance must never raise this stricter 20% ceiling.
+- If a lower participant/configured limit is expressed as a percentage p, convert it separately for each week to minutes: floor(T × p ÷ 100). If both a minute limit and a percentage limit apply, use the lower converted minute value.
+- Applicable cap = the lowest of the 20% ceiling, the core protocol's 480-minute weekly digital maximum, any lower participant/configured minute limit, and any lower percentage limit converted to minutes. The core protocol's 50% allowance must never raise this stricter 20% ceiling.
 - Show T, D, the formula with substituted numbers, the percentage, and the applicable cap. Confirm D is within the applicable cap and the digital share is no more than 20%.
 - If a plan exceeds the cap, revise it before presenting it. Count every planned session consistently; do not omit sessions from T or D.
 - If T is zero, the share is undefined and that week cannot pass validation; add planned leisure minutes before use. Do not plan digital minutes until T is positive.
@@ -61,7 +62,8 @@ Complete this for every session. These are the only post-session evaluation prom
 - Planned digital minutes (D): ______
 - Calculation: D ÷ T × 100 = ______ ÷ ______ × 100 = ______%
 - 20% ceiling: floor(T × 0.20) = ______ minutes
-- Any stricter applicable limit and source: ____________________
+- Any stricter applicable minute limit and source: ____________________
+- Any stricter applicable percentage limit and source: ______% → floor(T × ______ ÷ 100) = ______ minutes
 - Applicable cap (lowest limit): ______ minutes
 - Compliance: D ≤ applicable cap? Yes / No. Digital share ≤ 20%? Yes / No.
 - If either answer is No, revise the plan and recalculate before using it.
@@ -70,8 +72,13 @@ Complete this for every session. These are the only post-session evaluation prom
 
 - What helped mood or restoration? ____________________
 - Actual total leisure minutes: ______ · Actual digital minutes: ______
-- Actual digital share (if actual total > 0): ______ ÷ ______ × 100 = ______%
-- Was the applicable cap met in practice? Yes / No / With conditions
+- Actual digital share (if actual total > 0): actual digital minutes ÷ actual total leisure minutes × 100 = ______ ÷ ______ × 100 = ______%
+- Actual 20% ceiling: floor(actual total leisure minutes × 0.20) = ______ minutes
+- Any lower actual/configured minute limit: ______ minutes
+- Any lower actual/configured percentage limit: ______% → floor(actual total leisure minutes × ______ ÷ 100) = ______ minutes
+- Actual applicable cap = lowest of the actual 20% ceiling, 480 minutes, and any lower configured limits = ______ minutes
+- Was actual digital time within the actual applicable cap? Yes / No / With conditions
+- If actual total leisure minutes are zero, the share is undefined and actual cap compliance cannot be determined.
 - What could replace digital time with an offline/real-world option, if useful? ____________________
 - What small adjustment, if any, would support restoration next week? ____________________
 

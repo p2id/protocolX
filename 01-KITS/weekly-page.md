@@ -24,7 +24,8 @@ Add or remove rows as needed. Use one row per session, including multiple sessio
 - Planned digital minutes (D): ______
 - Digital share = planned digital minutes ÷ total planned leisure minutes × 100 = D ÷ T × 100 = ______ ÷ ______ × 100 = ______%
 - 20% ceiling = floor(T × 0.20) = ______ minutes
-- Applicable cap = the lowest of the 20% ceiling, the core protocol's 480-minute weekly maximum, and any lower participant/configured/applicable limit = ______ minutes
+- Any lower percentage limit p, if used: floor(T × p ÷ 100) = ______ minutes (calculate separately for this week).
+- Applicable cap = the lowest of the 20% ceiling, 480 minutes, any lower minute limit, and any lower percentage limit converted to minutes = ______ minutes
 - D ≤ applicable cap? Yes / No
 - Digital share ≤ 20%? Yes / No
 - If T is zero, the share is undefined and the week cannot pass validation. Add planned leisure minutes before use; do not plan digital minutes while T is zero.
@@ -75,7 +76,12 @@ The leisure schedule's 20% digital ceiling is stricter than the core protocol's 
 - Applicable cap: ______ minutes · Was the plan within the cap? Yes / No
 - Actual total leisure minutes: ______ · Actual digital minutes: ______
 - Actual digital share = actual digital minutes ÷ actual total leisure minutes × 100 = ______ ÷ ______ × 100 = ______%
-- Was the applicable cap met in practice? Yes / No / With conditions
+- Actual 20% ceiling = floor(actual total leisure minutes × 0.20) = ______ minutes.
+- Any lower actual/configured minute limit: ______ minutes.
+- Any lower actual/configured percentage limit: ______% → floor(actual total leisure minutes × ______ ÷ 100) = ______ minutes.
+- Actual applicable cap = lowest of the actual 20% ceiling, 480 minutes, and any lower configured limits = ______ minutes.
+- Was actual digital time within the actual applicable cap? Yes / No / With conditions.
+- If actual total leisure minutes are zero, the share is undefined and actual cap compliance cannot be determined.
 - What could replace digital time with an offline/real-world option, if useful? ____________________
 - What else supported restoration or could be adjusted next week? ____________________
 - One core-protocol rule to change this month (or none): ____________________

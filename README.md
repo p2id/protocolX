@@ -18,7 +18,7 @@ The prompt/template works in any text editor or text-based assistant, on paper, 
 - Every digital session needs a short reason and an offline/real-world alternative.
 - Every session includes exactly these prompts: “What did it take?”, “What did it give?”, and “Would you repeat it?” (yes / no / with conditions).
 - Every schedule includes a weekly review of mood/restoration, cap compliance, and possible offline/real-world alternatives.
-- Digital minutes must be no more than 20% of total planned leisure time, or any lower applicable participant/configured/core-protocol limit.
+- Digital minutes must be no more than 20% of total planned leisure time, or any lower applicable participant/configured/core-protocol limit. If a lower limit is expressed as a percentage, convert it separately for each week to minutes using floor(weekly total × percentage ÷ 100).
 - Show the arithmetic: planned digital minutes ÷ total planned leisure minutes × 100 = digital share. The applicable cap is the lowest of the 20% ceiling, the core protocol's 480-minute weekly maximum, and any lower applicable limit. Revise an over-cap plan before presenting it.
 - The cap is a neutral planning constraint, not a judgment that digital leisure is inherently harmful.
 - Keep personal constraints and reflections private. Public proposals exclude identifying details and private reflection answers.
