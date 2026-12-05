@@ -24,6 +24,7 @@ Add or remove rows as needed. Use one row per session, including multiple sessio
 - Planned digital minutes (D): ______
 - Digital share = planned digital minutes ÷ total planned leisure minutes × 100 = D ÷ T × 100 = ______ ÷ ______ × 100 = ______%
 - 20% ceiling = floor(T × 0.20) = ______ minutes
+- Any lower participant/configured minute limit and source (write “none” if not applicable): ______
 - Any lower percentage limit p, if used: floor(T × p ÷ 100) = ______ minutes (calculate separately for this week).
 - Applicable cap = the lowest of the 20% ceiling, 480 minutes, any lower minute limit, and any lower percentage limit converted to minutes = ______ minutes
 - D ≤ applicable cap? Yes / No
