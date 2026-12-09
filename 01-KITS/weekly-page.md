@@ -1,4 +1,4 @@
-# Weekly page — leisure schedule and core review
+# Weekly page — leisure schedule and review
 
 Print or copy one page per seven-day week. For a plan spanning multiple weeks, use a separate page and calculation for each week. Leisure is a biological and psychological necessity; this page organizes participant-chosen leisure and restoration, not productivity. It does not prescribe, rank, or prefer any activity.
 
@@ -50,26 +50,6 @@ Complete this for every session. The post-session evaluation consists of exactly
 
 Add rows to match every planned session. Keep private answers local.
 
-## Core Protocol X readings (separate from the three reflection prompts)
-
-These optional scoring fields preserve the existing core weekly-review method; they do not add prompts to the three-part post-session leisure evaluation.
-
-| Day/session | VRI | CEI | CQI (or N/A) | ARI | WII | Score |
-|---|---:|---:|---:|---:|---:|---:|
-| Mon | | | | | | |
-| Tue | | | | | | |
-| Wed | | | | | | |
-| Thu | | | | | | |
-| Fri | | | | | | |
-| Sat | | | | | | |
-| Sun | | | | | | |
-
-**Weekly value of a reading** = Σ(reading × minutes) ÷ Σ(minutes for sessions where that reading applies). For Give (CQI), leave out sessions marked N/A.
-
-**Core targets:** VRI ≥ 6 · CEI ≥ 6 · CQI ≥ 5 · ARI ≤ 4 · WII ≤ 3 · Score ≥ 7.
-
-The leisure schedule's 20% digital ceiling is stricter than the core protocol's general weekly allowance. Do not use the core allowance to raise the 20% ceiling or any lower participant/configured limit.
-
 ## Weekly review
 
 - What helped mood or restoration? ____________________
@@ -85,8 +65,6 @@ The leisure schedule's 20% digital ceiling is stricter than the core protocol's 
 - If actual total leisure minutes are zero, the share is undefined and actual cap compliance cannot be determined.
 - What could replace digital time with an offline/real-world option, if useful? ____________________
 - What else supported restoration or could be adjusted next week? ____________________
-- One core-protocol rule to change this month (or none): ____________________
-- What I noticed: ____________________
 
 ## Privacy, portability, and publication
 
