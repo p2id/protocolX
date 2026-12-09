@@ -32,6 +32,8 @@ Add or remove rows as needed. Use one row per session, including multiple sessio
 - If T is zero, the share is undefined and the week cannot pass validation. Add planned leisure minutes before use; do not plan digital minutes while T is zero.
 - If either check fails, revise the plan and recalculate before use or sharing.
 
+Real-world is the default. Where practical, reduce planned digital minutes and shift that time to participant-chosen real-world sessions; if no suitable session is chosen, leave the time unplanned. Do not prescribe activity content.
+
 The 20% ceiling is a neutral planning constraint, not a judgment that digital leisure is inherently harmful. The stricter applicable limit always governs.
 
 ## Post-session evaluation

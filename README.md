@@ -13,7 +13,7 @@ The prompt/template works in any text editor or text-based assistant, on paper, 
 ## Schedule rules
 
 - Leisure only: no work, study, chores, errands, or obligations disguised as leisure.
-- Exactly two session types, using these exact lowercase labels: real-world and digital. Real-world is the default.
+- Exactly two session types, using these exact lowercase labels: real-world and digital. Real-world is the default; where practical, reduce planned digital minutes and shift that time to participant-chosen real-world sessions or leave it unplanned.
 - The template and generator organize schedule structure only. They do not invent, prescribe, rank, or prefer activity content; the participant chooses a label or leaves it blank.
 - Every digital session needs a short reason and an offline/real-world alternative.
 - Every session includes exactly these prompts: “What did it take?”, “What did it give?”, and “Would you repeat it?” (yes / no / with conditions).

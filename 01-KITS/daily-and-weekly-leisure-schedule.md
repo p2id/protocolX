@@ -9,7 +9,7 @@ This standalone, editable template works on paper or in any text editor or text-
 Organize participant-chosen leisure into a daily or weekly plan. Exclude work, study, chores, errands, and obligations disguised as leisure.
 
 1. Use exactly two session types with these exact labels: **real-world** and **digital**. Real-world uses the physical world as its main medium; digital uses a screen, device, or internet. Split a session if its medium changes. Each session has exactly one type.
-2. Real-world is the default. Digital leisure is not inherently harmful; the cap is a neutral planning constraint, not a judgment.
+2. Real-world is the default. Where practical, reduce planned digital minutes and shift that time to participant-chosen real-world sessions; if no suitable session is chosen, leave the time unplanned. Do not prescribe, rank, or prefer activity content. Digital leisure is not inherently harmful; the cap is a neutral planning constraint, not a judgment.
 3. Organize session count, timing, and duration only. Keep the activity field optional and participant-controlled. Where practical, keep sessions self-sufficient and feasible with resources already available; do not assume spending, subscriptions, special equipment, or another person's participation.
 4. Adapt the structure to time, energy, access, safety, and context without publishing sensitive details.
 5. Every digital session needs a short reason and an offline/real-world alternative. Leave these fields blank for real-world sessions.

@@ -10,7 +10,7 @@ Open index.html in a modern browser. No build step, server, analytics, remote sc
 
 - Configure schedule length, available minutes, structure, output format, a minute-based weekly digital maximum shared across weeks, and number of digital sessions to try to include. If a lower personal limit is expressed as a percentage and converts to different minute caps by week, use the standalone template for per-week values.
 - The tool organizes session count, type, and duration only. It does not invent, prescribe, rank, or prefer activity content. The participant supplies an activity label or leaves it blank.
-- Exactly two session types: real-world and digital, using those exact lowercase labels. Real-world is the default.
+- Exactly two session types: real-world and digital, using those exact lowercase labels. Real-world is the default; where practical, reduce planned digital minutes and shift that time to participant-chosen real-world sessions or leave it unplanned.
 - Every digital session requires a short reason and an offline/real-world alternative.
 - Every session includes exactly these post-session prompts: “What did it take?”, “What did it give?”, and “Would you repeat it?” (yes / no / with conditions).
 - Live validation shows planned digital minutes, total planned leisure minutes, the share formula, the 20% ceiling, applicable cap, and compliance.
