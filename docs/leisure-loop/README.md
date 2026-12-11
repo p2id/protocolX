@@ -8,19 +8,19 @@ Open index.html in a modern browser. No build step, server, analytics, remote sc
 
 ## Schedule organization
 
-- Configure schedule length, available minutes, structure, output format, a minute-based weekly digital maximum shared across weeks, and number of digital sessions to try to include. If a lower personal limit is expressed as a percentage and converts to different minute caps by week, use the standalone template for per-week values.
+- Configure schedule length, available minutes, structure, output format, a shared minute-based weekly digital maximum, an optional shared percentage maximum, and the number of digital sessions to try to include. Both limits are applied independently to each week. If minute or percentage limits differ by week, use the standalone template for per-week values.
 - The tool organizes session count, type, and duration only. It does not invent, prescribe, rank, or prefer activity content. The participant supplies an activity label or leaves it blank.
 - Exactly two session types: real-world and digital, using those exact lowercase labels. Real-world is the default; where practical, reduce planned digital minutes and shift that time to participant-chosen real-world sessions or leave it unplanned.
 - Every digital session requires a short reason and an offline/real-world alternative.
 - Every session includes exactly these post-session prompts: “What did it take?”, “What did it give?”, and “Would you repeat it?” (yes / no / with conditions).
-- Live validation shows planned digital minutes, total planned leisure minutes, the share formula, the 20% ceiling, applicable cap, and compliance.
+- Live validation shows planned digital minutes, total planned leisure minutes, the share formula, the 20% ceiling, any lower percentage limit converted separately for each week, the applicable cap, and compliance. Plans shorter than seven days and final incomplete weeks are labelled and calculated as partial weeks.
 - Weekly review recalculates the actual 20% ceiling and actual applicable cap from actual leisure minutes, and records mood/restoration and offline alternatives.
 - The 20% cap is mandatory. The effective cap is the lowest of the 20% ceiling, the core protocol's 480-minute weekly maximum, and any lower participant/configured limit.
 - Public export includes blank review prompts but excludes entered private reflections and weekly-review answers. Review participant-entered labels and digital reasons for identifying details before sharing.
 
 ## Digital-cap arithmetic
 
-Planned digital minutes ÷ total planned leisure minutes × 100 = digital share. The 20% ceiling in minutes is floor(total planned leisure minutes × 0.20). Any lower percentage limit is converted separately for each week to minutes using floor(weekly total × percentage ÷ 100). The optional organizer accepts one minute-based maximum shared across weeks; if per-week percentage conversions differ, use the standalone template. Confirm the share is at most 20% and planned digital minutes are within the lowest applicable cap. The weekly review recalculates the actual 20% ceiling and applicable cap from actual totals. Revise any over-cap plan before export or proposal. The cap is a neutral planning constraint, not a judgment about digital leisure.
+Planned digital minutes ÷ total planned leisure minutes × 100 = digital share. The 20% ceiling in minutes is floor(total planned leisure minutes × 0.20). Any lower percentage limit is converted separately for each week to minutes using floor(weekly total × percentage ÷ 100). The optional organizer accepts one minute-based maximum and one percentage-based maximum shared across weeks; each is applied or converted separately to every week. If a configured limit differs by week, use the standalone template. Confirm the share is at most 20% and planned digital minutes are within the lowest applicable cap. The weekly review recalculates the actual 20% ceiling and applicable cap from actual totals. Revise any over-cap plan before export or proposal. The cap is a neutral planning constraint, not a judgment about digital leisure.
 
 ## Community publication
 

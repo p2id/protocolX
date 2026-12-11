@@ -1,6 +1,6 @@
 # Weekly page — leisure schedule and review
 
-Print or copy one page per seven-day week. For a plan spanning multiple weeks, use a separate page and calculation for each week. Leisure is a biological and psychological necessity; this page organizes participant-chosen leisure and restoration, not productivity. It does not prescribe, rank, or prefer any activity.
+Print or copy one page per seven-day week. For a plan shorter than seven days, label it as a partial week and calculate using every planned leisure session in that period. For a plan spanning multiple weeks, use a separate page and calculation for each seven-day week and any final partial week. Leisure is a biological and psychological necessity; this page organizes participant-chosen leisure and restoration, not productivity. It does not prescribe, rank, or prefer any activity.
 
 ## Plan
 
